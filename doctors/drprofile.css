@@ -108,7 +108,7 @@
 
 /* General Profile Layout */
 .profile-container {
-    padding-top: 30px;
+    padding-top: 120px;
     padding-bottom: 50px;
     animation: fadeIn 0.6s ease-out;
 }
